@@ -1054,7 +1054,7 @@ on the live registry, one console session):
 |---|---|---|---|---|
 | The platform hub | `oiml-smart-platform` | `https://platform.oimlsmart.org/api/auth/signin/oidc` | `grid` | `roles` |
 | The demo hub | `oiml-smart-demo` | `https://demo.oimlsmart.org/api/auth/signin/oidc` | `monitor` | `roles` |
-| The NMI instance | `oiml-smart-nmi` | `https://nmi.oimlsmart.org/api/auth/signin/oidc` | `scale` | `roles` |
+| The issuing authority instance | `oiml-smart-ia` | `https://ia.oimlsmart.org/api/auth/signin/oidc` | `scale` | `roles` |
 | The test laboratory | `oiml-smart-tl` | `https://tl.oimlsmart.org/api/auth/signin/oidc` | `flask` | `request` |
 | Ommisa | `oiml-ai` | `https://ai.oimlsmart.org/auth/login` | `chat` | `open` |
 

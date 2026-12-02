@@ -1451,7 +1451,7 @@ hashed at rest either way. The four committed clients:
 |---|---|---|---|
 | `oiml-smart-platform` | platform.oimlsmart.org | `https://platform.oimlsmart.org/api/auth/callback/oidc` | the hub's full console set: `admin`, `cs_admin`, `biml_officer`, `ia_officer`, `case_officer`, `certification_officer`, `signatory`, `tl_operator`, `mc_member`, `rc_member`, `executive_secretary`, `applicant`, `viewer` |
 | `oiml-smart-demo` | demo.oimlsmart.org | `https://demo.oimlsmart.org/api/auth/callback/oidc` | the same (the demo hub serves every console) |
-| `oiml-smart-nmi` | nmi.oimlsmart.org | `https://nmi.oimlsmart.org/api/auth/callback/oidc` | `admin`, `ia_officer`, `case_officer`, `certification_officer`, `signatory`, `tl_operator`, `viewer` |
+| `oiml-smart-ia` | ia.oimlsmart.org | `https://ia.oimlsmart.org/api/auth/callback/oidc` | `admin`, `ia_officer`, `case_officer`, `certification_officer`, `signatory`, `tl_operator`, `viewer` |
 | `oiml-smart-tl` | tl.oimlsmart.org | `https://tl.oimlsmart.org/api/auth/callback/oidc` | `admin`, `tl_operator`, `viewer` |
 
 Every client's policy carries `claims: ["roles", "groups", "org"]` and
