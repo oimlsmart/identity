@@ -43,7 +43,7 @@ jobs:
       BACKUP_BUCKET: oiml-identity-backups
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Resolve the snapshot key (the input, else the latest backup run's)
         id: key
